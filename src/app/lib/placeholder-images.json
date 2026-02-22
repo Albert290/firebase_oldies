@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-gym",
+      "description": "Modern high-end gym interior",
+      "imageUrl": "https://picsum.photos/seed/gym1/1200/800",
+      "imageHint": "modern gym"
+    },
+    {
+      "id": "member-avatar-1",
+      "description": "Fitness enthusiast profile",
+      "imageUrl": "https://picsum.photos/seed/user1/200/200",
+      "imageHint": "person fitness"
+    },
+    {
+      "id": "member-avatar-2",
+      "description": "Athlete profile",
+      "imageUrl": "https://picsum.photos/seed/user2/200/200",
+      "imageHint": "athlete portrait"
+    },
+    {
+      "id": "plan-basic",
+      "description": "Basic gym equipment",
+      "imageUrl": "https://picsum.photos/seed/weights/400/300",
+      "imageHint": "dumbbells weights"
+    },
+    {
+      "id": "plan-premium",
+      "description": "Personal training session",
+      "imageUrl": "https://picsum.photos/seed/training/400/300",
+      "imageHint": "personal trainer"
+    }
+  ]
+}
